@@ -1,0 +1,34 @@
+# Ignore build output and debug files
+Debug/
+*.elf
+*.list
+*.map
+*.o
+*.d
+*.su
+*.cyclo
+*.mk
+objects.list
+objects.mk
+sources.mk
+# Ignore IDE and launch files
+*.launch
+# Ignore PDF and documentation
+*.pdf
+# Ignore user-specific files
+*.log
+*.tmp
+# Ignore backup files
+*~
+# Ignore system files
+.DS_Store
+Thumbs.db
+# STM32CubeIDE specific
+.settings/
+.cproject
+.project
+*.swp
+*.bak
+*.user
+# Ignore STM32CubeIDE metadata
+MCU1/.metadata/
